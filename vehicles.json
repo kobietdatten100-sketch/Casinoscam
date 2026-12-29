@@ -1,0 +1,18 @@
+{
+  "teams": [
+    "Tổ 1",
+    "Tổ 2",
+    "Tổ 3",
+    "Tổ 4"
+  ],
+  "vehicles": [
+    "Xe máy tuần tra",
+    "Xe máy công tác",
+    "Ô tô tuần tra",
+    "Ô tô chỉ huy",
+    "Ô tô chuyên dụng",
+    "Xe bán tải",
+    "Xe cứu thương",
+    "Phương tiện khác"
+  ]
+}
